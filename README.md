@@ -2,15 +2,12 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=andmunoz&color=blueviolet&style=flat)
 
-## 👨‍💻 About Me
+## 👨‍💻 About Meitories
 
 *   🎓 I'm **Software Engineer**.
 *   💼 Currently work in software development as Product Manager and I'm university proffesor of software courses.
 *   🚀 I want to improve my **Development skills**.
 *   ⚡ In my free time, I love Videogames, Role Playing games, movies, series and music.
-
-[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=ti3v42-inacap-2026&theme=radical)](https://github.com/andmunoz/ti3v42-inacap-2026)
-[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=bootcamp-uchile-2026&theme=radical)](https://github.com/andmunoz/bootcamp-uchile-2026)
 
 ## 🛠️ Skills & Tech Stack
 
@@ -21,6 +18,11 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andmunoz&theme=radical&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+
+## 📦 My Repositories
+
+[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=ti3v42-inacap-2026&theme=radical)](https://github.com/andmunoz/ti3v42-inacap-2026)
+[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=bootcamp-uchile-2026&theme=radical)](https://github.com/andmunoz/bootcamp-uchile-2026)
 
 ## 📊 GitHub Statistics
 
