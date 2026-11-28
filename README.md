@@ -7,6 +7,8 @@
 *   🚀 I want to improve my **Development skills**.
 *   ⚡ In my free time, I love Videogames, Role Playing games, movies, series and music.
 
+[![Repository for Android/Arduino Academic Examples](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=ti3v42-inacap-2026&theme=radical)](https://github.com/andmunoz/ti3v42-inacap-2026)
+
 ## 🛠️ Skills & Tech Stack
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
