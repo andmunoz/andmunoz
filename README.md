@@ -1,11 +1,11 @@
-# ¡Hi! 👋 I'm Andmunoz
+# Hi! 👋 I'm Andmunoz
 
 ## 👨‍💻 About Me
 
-*   🎓 I'm **Software Engineering**.
-*   💼 Actually work in software development as Product Manager and I'm universitary proffesor of software courses.
+*   🎓 I'm **Software Engineer**.
+*   💼 Currently work in software development as Product Manager and I'm university proffesor of software courses.
 *   🚀 I want to improve my **Development skills**.
-*   ⚡ In my free time, i love [Videogames, Role Playing games, movies, series and music].
+*   ⚡ In my free time, I love Videogames, Role Playing games, movies, series and music.
 
 ## 🛠️ Skills & Tech Stack
 
@@ -15,7 +15,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andmunoz&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andmunoz&theme=radical&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
 
 ## 📊 GitHub Statistics
 
