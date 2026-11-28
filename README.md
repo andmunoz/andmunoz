@@ -7,7 +7,8 @@
 *   🚀 I want to improve my **Development skills**.
 *   ⚡ In my free time, I love Videogames, Role Playing games, movies, series and music.
 
-[![Repository for Android/Arduino Academic Examples](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=ti3v42-inacap-2026&theme=radical)](https://github.com/andmunoz/ti3v42-inacap-2026)
+[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=ti3v42-inacap-2026&theme=radical)](https://github.com/andmunoz/ti3v42-inacap-2026)
+[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=bootcamp-uchile-2026&theme=radical)](https://github.com/andmunoz/bootcamp-uchile-2026)
 
 ## 🛠️ Skills & Tech Stack
 
@@ -22,3 +23,7 @@
 ## 📊 GitHub Statistics
 
 [![GitHub Stats](https://github-readme-stats.vercel.app/api?username=andmunoz&show_icons=true&show=reviews,discussions_started&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+
+## 🤝 Let's Connect!
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([TU_LINK_DE_LINKEDIN](https://www.linkedin.com/in/andmunoz/))
