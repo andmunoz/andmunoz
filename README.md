@@ -1,5 +1,7 @@
 # Hi! 👋 I'm Andmunoz
 
+![Profile Views](https://komarev.com/ghpvc/?username=andmunoz&color=blueviolet&style=flat)
+
 ## 👨‍💻 About Me
 
 *   🎓 I'm **Software Engineer**.
