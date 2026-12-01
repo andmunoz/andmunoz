@@ -2,7 +2,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=andmunoz&color=blueviolet&style=flat)
 
-## 👨‍💻 About Meitories
+## 👨‍💻 About Me
 
 *   🎓 I'm **Software Engineer**.
 *   💼 Currently work in software development as Product Manager and I'm university proffesor of software courses.
