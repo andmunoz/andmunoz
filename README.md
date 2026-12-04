@@ -17,16 +17,10 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andmunoz&theme=radical&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
-
 ## 📦 My Repositories
 
-[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=ti3v42-inacap-2026&theme=radical)](https://github.com/andmunoz/ti3v42-inacap-2026)
-[![Repo Readme](https://github-readme-stats.vercel.app/api/pin/?username=andmunoz&repo=bootcamp-uchile-2026&theme=radical)](https://github.com/andmunoz/bootcamp-uchile-2026)
-
-## 📊 GitHub Statistics
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=andmunoz&show_icons=true&show=reviews,discussions_started&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+* [ti3v42-inacap-2026](https://github.com/andmunoz/ti3v42-inacap-2026)
+* [bootcamp-uchile-2026](https://github.com/andmunoz/bootcamp-uchile-2026)
 
 ## 🤝 Let's Connect!
 
